@@ -137,7 +137,7 @@ export default function Footer() {
                 <circle cx="12" cy="10" r="3" />
               </svg>
               <span className="text-[12px] text-white/50 leading-relaxed">
-                Bolaura, Bolaurabazar, Sylhet, Bangladesh, 3100
+                Shahi Eidgah Road, Kumar Para, Sylhet-3100 Bangladesh
               </span>
             </div>
             <div className="flex gap-3 items-center">
@@ -188,7 +188,7 @@ export default function Footer() {
           © 2026 <span className="text-gold">M.A Luxury Zone</span>. All rights
           reserved.
         </div>
-        <div>Bolaura, Bolaurabazar, Sylhet, Bangladesh, 3100</div>
+        <div>Shahi Eidgah Road, Kumar Para, Sylhet-3100 Bangladesh</div>
       </div>
     </footer>
   );
